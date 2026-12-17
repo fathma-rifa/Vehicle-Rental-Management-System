@@ -22,12 +22,6 @@ A console-based Vehicle Rental Management System developed using Python. This pr
 - Constructors
 - Method Overriding
 
-## How to Run
-1. Install Python.
-2. Clone or download this repository.
-3. Open the project folder.
-4. Run the following command:
-   `python vehicle_rental.py`
 
 ## Author
 fathima rifa
